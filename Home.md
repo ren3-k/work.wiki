@@ -79,3 +79,13 @@ Please report this issue:
     EOS
   end
 ```
+
+
+
+## configure
+
+```
+./configure --enable-nls --with-libxml --with-libxslt
+```
+
+
