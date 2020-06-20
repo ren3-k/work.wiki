@@ -64,3 +64,18 @@ Please report this issue:
 /usr/local/Homebrew/Library/Homebrew/cmd/install.rb:259:in `install'
 /usr/local/Homebrew/Library/Homebrew/brew.rb:110:in `<main>'
 ```
+
+
+
+メッセージが表示されない
+インストールはできている
+.undentを削除する
+```
+  def caveats; <<-EOS.undent
+    To use the DocBook SGML package in your SGML toolchain,
+    you need to add the following to your ~/.bashrc:
+
+    export SGML_CATALOG_FILES="#{etc}/sgml/catalog"
+    EOS
+  end
+```
