@@ -85,7 +85,7 @@ Please report this issue:
 ## configure
 
 ```
-./configure --enable-nls --with-libxml --with-libxslt
+LDFLAGS="-L/usr/local/opt/gettext/lib" CPPFLAGS="-I/usr/local/opt/gettext/include" ./configure --enable-nls --with-libxml --with-libxslt 
 ```
 
 
