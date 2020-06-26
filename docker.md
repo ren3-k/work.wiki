@@ -21,4 +21,8 @@ git clone https://github.com/pgsql-jp/jpug-doc.git
 
 cd jpug-doc/
 
+| URL | http://jpug-doc-web:1080/ |
+| クロール対象とするURL | http://jpug-doc-web:1080/.* |
+| 間隔 | 10 ミリ秒 |
+
 
